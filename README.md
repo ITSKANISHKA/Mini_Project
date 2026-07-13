@@ -7,7 +7,6 @@ A powerful no-code workflow automation platform with role-based access, real Gma
 - **Team:** A4AI (Team ID: 60)
 - **Institute:** GLA University  
 - **Course:** Mini-Project
-- **Date:** November 28, 2025
 
 - DEPLOYED MODEL__
 - https://agentic-automation-workflow-builder-orpin.vercel.app/
@@ -27,9 +26,7 @@ A powerful no-code workflow automation platform with role-based access, real Gma
 **Frontend:** React 19, Vite 7, Tailwind CSS 3.4, React Router, @dnd-kit, Lucide React, Axios  
 **Backend:** Node.js 22, Express 4, Nodemailer 6.9, Node-cron 3.0  
 **Email:** Gmail SMTP with App Password authentication
-
 ---
-
 ## 🚀 Quick Start Guide
 
 ### Prerequisites
